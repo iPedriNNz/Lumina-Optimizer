@@ -1,127 +1,177 @@
 # ⚡ Lumina-Optimus PRO
 
-Lumina-Optimus PRO é uma suíte avançada de otimização para **hardware antigo** (Celeron, Pentium, i3 antigos), com modos inteligentes e agressivos.
+Lumina-Optimus PRO é uma suíte avançada de otimização de sistema focada
+em extrair o máximo desempenho de hardware antigo ou limitado.
 
----
+------------------------------------------------------------------------
 
-# 🚀 MODOS DISPONÍVEIS
+# 🚀 VISÃO GERAL
+
+Este projeto aplica otimizações reais em:
+
+-   CPU
+-   RAM
+-   Disco (HDD/SSD)
+-   Serviços do sistema
+-   Rede
+-   Prioridade de processos
+
+------------------------------------------------------------------------
+
+# 🧠 MODOS DE OPERAÇÃO
 
 ## 🔧 Modo Seguro
-Otimizações básicas sem risco:
-- Ajustes de memória
-- Apps essenciais
-- Pequenos ganhos de desempenho
+
+Aplica apenas ajustes leves: - Redução do uso de swap - Nenhuma
+alteração crítica
+
+✔ Seguro para qualquer usuário
+
+------------------------------------------------------------------------
 
 ## ⚡ Modo Performance
-Equilíbrio ideal:
-- Kernel tuning
-- CPU em modo performance
-- ZRAM ativa
-- Melhor I/O
+
+Equilíbrio ideal: - Ativa ZRAM - CPU em modo performance - Otimização de
+disco
+
+✔ Melhor escolha geral
+
+------------------------------------------------------------------------
 
 ## 🎮 Modo Gamer
-Focado em latência:
-- Desativa serviços em background
-- Prioriza CPU para apps
-- Otimiza rede
-- Reduz input lag
+
+Foco em latência: - Prioriza CPU para apps - Reduz serviços em
+background - Ajusta rede
+
+✔ Ideal para jogos
+
+------------------------------------------------------------------------
 
 ## 🔥 Modo Ultra Aggressive
-EXTREMO:
-- Remove serviços não essenciais
-- Desativa logs
-- Máxima performance
-⚠️ Pode quebrar funções do sistema
 
----
+Modo extremo: - Desativa serviços do sistema - Remove logs - Reduz
+consumo ao mínimo
 
-# 🧠 IA DE DETECÇÃO
+⚠️ Pode quebrar funcionalidades
 
-O script detecta automaticamente:
-- Tipo de CPU
-- RAM disponível
-- Disco (HDD ou SSD)
+------------------------------------------------------------------------
 
-E aplica ajustes ideais automaticamente.
+# 🐧 COMO USAR NO LINUX
 
----
+## 📥 1. Baixar o script
 
-# 🐧 COMPATIBILIDADE LINUX
+``` bash
+wget https://github.com/seuusuario/Lumina-Optimus/lumina_linux.sh
+```
 
-✔ Funciona em:
-- Debian
-- Ubuntu
-- Zorin
-- Linux Mint
-- Arch (modo parcial)
-- Fedora (modo parcial)
+## 📁 2. Entrar na pasta (se necessário)
 
-O script adapta comandos automaticamente.
+``` bash
+cd ~/Downloads
+```
 
----
+## 🔐 3. Dar permissão
 
-# 🐧 USO LINUX
-
+``` bash
 chmod +x lumina_linux.sh
+```
+
+## ▶️ 4. Executar
+
+``` bash
 ./lumina_linux.sh
+```
 
----
+## 🎯 5. Escolher modo
 
-# 🪟 USO WINDOWS
+Digite: 1 Safe\
+2 Performance\
+3 Gamer\
+4 Ultra
 
-PowerShell (Admin):
+------------------------------------------------------------------------
 
+# 🪟 COMO USAR NO WINDOWS
+
+## 🛑 1. Abrir PowerShell (Admin)
+
+## 🔓 2. Permitir execução
+
+``` powershell
 Set-ExecutionPolicy Bypass -Scope Process -Force
-./lumina_win.ps1
+```
 
----
+## 📁 3. Navegar
 
-# ⚙️ O QUE CADA OTIMIZAÇÃO FAZ
+``` powershell
+cd $env:USERPROFILE\Downloads
+```
+
+## ▶️ 4. Executar
+
+``` powershell
+.\lumina_win.ps1
+```
+
+## 🎯 5. Escolher modo
+
+1 Safe\
+2 Performance\
+3 Gamer\
+4 Ultra
+
+------------------------------------------------------------------------
+
+# ⚙️ EXPLICAÇÃO DAS OTIMIZAÇÕES
+
+## SWAPPINESS
+
+Menos uso de disco → mais rápido
 
 ## ZRAM
-Cria RAM comprimida → menos uso de disco.
 
-## CPU Governor
-Força CPU em performance máxima.
+Mais RAM virtual
 
-## I/O Scheduler
-Melhora leitura/escrita do disco.
+## CPU PERFORMANCE
+
+CPU sempre no máximo
+
+## I/O SCHEDULER
+
+Melhor leitura/escrita
 
 ## Win32PrioritySeparation
-Prioriza apps → mais FPS.
+
+Mais prioridade para apps
 
 ## SysMain OFF
-Remove uso excessivo de disco.
+
+Menos uso de disco
 
 ## Telemetria OFF
-Menos processos invisíveis.
 
----
+Menos processos ocultos
+
+## Rede otimizada
+
+Menor latência
+
+------------------------------------------------------------------------
 
 # 📦 SOFTWARES
 
-Linux:
-- preload
-- htop
-- stacer
-- chrome
+Linux: - preload - htop - stacer - chrome
 
-Windows:
-- chrome
-- vlc
-- 7zip
+Windows: - chrome - vlc - 7zip
 
----
+------------------------------------------------------------------------
 
 # ⚠️ AVISO
 
-Modo Ultra pode:
-- Quebrar funções
-- Reduzir segurança
+Use com cuidado. Faça backup.
 
-Use com responsabilidade.
+------------------------------------------------------------------------
 
----
+# 📜 LICENÇA
 
-# 📜 Licença
 MIT
